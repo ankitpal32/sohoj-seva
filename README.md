@@ -4,48 +4,70 @@
 
 **Tagline:** Making government services easier to access.
 
-**Sohoj Seva (সহজ সেবা)** is an offline-first, Bengali-first Panchayat help-desk assistant prototype designed for Panchayat and Jana Seva Kendra (JSK) operators. Built for demonstration at the Seva First Innovation Challenge (SFIC) 2026, Eastern Region, Track A: Product or Technology (Village & Panchayat Innovation).
+**Sohoj Seva** is an offline-first, Bengali-first civic-tech assistance platform for Gram Panchayat and Jana Seva Kendra (JSK) operators, built for **SFIC 2026 — Eastern Region, Track A**. It helps citizens prepare welfare scheme applications accurately before visiting an official portal—preventing avoidable rejections from missing documents or name-spelling mismatches.
 
-## Stage 1 Scope
+---
 
-This repository currently implements **Stage 1: Project Foundation**:
-- Responsive civic-tech application shell (desktop sidebar + mobile bottom navigation)
-- Centralized English (`en`) and Bengali (`bn`) localization
-- Five foundational screens with honest zero/empty states:
-  - **Dashboard** (`/`)
-  - **New Session** (`/new-session`) + structured workflow placeholder (`/new-session/workflow`)
-  - **Sessions** (`/sessions`)
-  - **Schemes** (`/schemes` — Annapurna Yojana preview)
-  - **Insights** (`/insights`)
-- Progressive Web App (PWA) app-shell caching, manifest, and live online/offline status indicator
+## Core Capabilities
+
+- **Three Role-Based Experiences:**
+  - **Citizen (`/citizen`):** Public scheme guide, preliminary eligibility reference, and interactive printable document checklist (isolated from operator records).
+  - **Operator (`/operator`):** Complete 5-step workflow—intake, rule-based preliminary assessment, local Bengali/English OCR review, name-variation check, bilingual checklist & editable draft A4 PDF export, IndexedDB persistence, and manual status tracking.
+  - **Supervisor (`/supervisor`):** Aggregate-only operational overview with `< 5` cohort privacy suppression and zero PII.
+- **Supported West Bengal Schemes (`/schemes/:schemeId`):**
+  1. **Annapurna Yojana** — Rule-based preliminary eligibility assessment & document preparation.
+  2. **Mukhyamantri Krishak Samman Nidhi (MKSN)** — Two-component farmer assistance reference (information & manual review only).
+  3. **Bharosha Scheme (BHARSHA)** — Youth assistance reference scheduled effective `1 January 2027` (information & manual review only).
+- **Offline-First & Privacy-Safe:**
+  - Local `tesseract.js` (`eng+ben`) OCR, bundled `Noto Sans Bengali` A4 PDF generation, Dexie IndexedDB (`sohoj_seva_db`), and Service Worker app-shell caching.
+  - Zero Aadhaar numbers or raw identity-document photographs stored in IndexedDB.
+
+---
 
 ## Tech Stack
 
-- **Frontend:** React, Vite, JavaScript (ES modules), Tailwind CSS, React Router, Lucide React
-- **PWA:** Web App Manifest, Service Worker (app-shell caching)
-- **Planned (Future Stages):** IndexedDB (local-first records), Node.js + Express + MongoDB (optional sync & aggregate analytics)
+- **Frontend:** React, Vite, Tailwind CSS, React Router, Lucide React
+- **Offline & Document Processing:** Dexie (IndexedDB), Service Worker, `tesseract.js`, `jsPDF`
+- **Optional Voice Proxy (`server/`):** Node.js, Express (BHASHINI ASR/TTS with server-side credentials)
 
-## Local Development
+---
+
+## Quick Start
 
 ```bash
+# 1. Start Frontend
 cd client
 npm install
 npm run dev
 ```
 
-### Build & Lint
+Open `http://localhost:5173/`.
 
 ```bash
-cd client
-npm run lint
-npm run build
-npm run preview
+# 2. Optional Voice Backend (only if using BHASHINI voice features)
+cd server
+npm install
+cp .env.example .env
+npm start
 ```
 
-## Documentation
+### Tests & Build
 
-- [Product Brief](docs/PRODUCT_BRIEF.md)
-- [Architecture](docs/ARCHITECTURE.md)
-- [Implementation Roadmap](docs/IMPLEMENTATION_ROADMAP.md)
-- [Privacy and Safety](docs/PRIVACY_AND_SAFETY.md)
+```bash
+cd client && npm test && npm run lint && npm run build
+cd ../server && npm test
+```
+
+- **Client Tests:** `16` files, `78/78` passed
+- **Server Tests:** `1` file, `6/6` passed
+
+---
+
+## Key Documentation
+
+- [Final 5-Minute Demo Guide](docs/FINAL_DEMO_GUIDE.md)
+- [Final MVP Scope](docs/FINAL_MVP_SCOPE.md)
+- [Final Test Results](docs/FINAL_MVP_TEST_RESULTS.md)
 - [Scheme Sources](docs/SCHEME_SOURCES.md)
+- [Privacy and Safety](docs/PRIVACY_AND_SAFETY.md)
+- [Known Limitations](docs/FINAL_MVP_KNOWN_LIMITATIONS.md)
