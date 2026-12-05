@@ -1,0 +1,128 @@
+{
+  "schemeId": "mksn",
+  "version": "1.0.0",
+  "assessmentMode": "info_only_manual_review",
+  "verificationStatus": "verified_core_manual_review",
+  "effectiveDate": "2026-10-29",
+  "notificationDate": "2026-10-29",
+  "notificationRef": "1128 (Cabinet Approval No. 309 dated 2026-10-21)",
+  "verifiedOn": "2026-12-05",
+  "name": {
+    "en": "Mukhyamantri Krishak Samman Nidhi (MKSN)",
+    "bn": "মুখ্যমন্ত্রী কৃষক সম্মান নিধি (MKSN)"
+  },
+  "category": {
+    "en": "Agriculture & Farmer Welfare",
+    "bn": "কৃষি ও কৃষক কল্যাণ"
+  },
+  "department": {
+    "en": "Department of Agriculture, Government of West Bengal",
+    "bn": "কৃষি দপ্তর, পশ্চিমবঙ্গ সরকার"
+  },
+  "beneficiaryCategory": {
+    "en": "Eligible farming families in West Bengal (landholders / cultivators)",
+    "bn": "পশ্চিমবঙ্গের যোগ্য কৃষক পরিবার (চাষযোগ্য জমির মালিক / চাষি)"
+  },
+  "statusLabel": {
+    "en": "Notified (Information & Manual Review Only)",
+    "bn": "বিজ্ঞপ্তি জারি হয়েছে (তথ্য ও ম্যানুয়াল যাচাই)"
+  },
+  "benefitSummary": {
+    "en": "Component 1: ₹4,000/year (<40 decimals) or ₹6,000/year (≥40 decimals) for non-PM-KISAN farmers. Component 2: ₹3,000/year state top-up for eligible PM-KISAN beneficiaries.",
+    "bn": "অংশ ১: PM-KISAN-বহির্ভূত কৃষকদের জন্য বছরে ₹৪,০০০ (<৪০ শতক) বা ₹৬,০০০ (≥৪০ শতক)। অংশ ২: যোগ্য PM-KISAN সুবিধাভোগীদের জন্য বছরে ₹৩,০০০ রাজ্য টপ-আপ।"
+  },
+  "description": {
+    "en": "State-level financial assistance scheme for eligible farming families in West Bengal, structured into two distinct components depending on whether the family receives Central PM-KISAN support.",
+    "bn": "পশ্চিমবঙ্গের যোগ্য কৃষক পরিবারের জন্য রাজ্য-স্তরের আর্থিক সহায়তা প্রকল্প, যা কেন্দ্রীয় PM-KISAN প্রাপ্তির ভিত্তিতে দুটি পৃথক অংশে বিভক্ত।"
+  },
+  "sources": {
+    "infoUrl": "https://krishakbandhu.wb.gov.in",
+    "portalUrl": "https://krishakbandhu.wb.gov.in",
+    "notes": {
+      "en": "Recast from earlier state farmer support framework via Agriculture Department Notification No. 1128 (29 Oct 2026). Official land-record verification is mandatory; Sohoj Seva does not infer eligibility from uploaded land documents.",
+      "bn": "কৃষি দপ্তরের ২৯ অক্টোবর ২০২৬-এর বিজ্ঞপ্তি নং ১১২৮ অনুযায়ী পূর্ববর্তী কৃষক সহায়তা কাঠামো পুনর্গঠিত। সরকারি জমির নথি যাচাই বাধ্যতামূলক; আপলোড করা নথি থেকে সহজ সেবা যোগ্যতা নির্ধারণ করে না।"
+    }
+  },
+  "components": [
+    {
+      "id": "component_1_land_based",
+      "title": {
+        "en": "Component 1: Land-Based Assistance (Non-PM-KISAN Farming Families)",
+        "bn": "অংশ ১: জমি-ভিত্তিক সহায়তা (PM-KISAN বহির্ভূত কৃষক পরিবার)"
+      },
+      "benefit": {
+        "en": "₹4,000 per year for cultivable landholdings below 40 decimals; ₹6,000 per year for 40 decimals or more (two seasonal instalments: Kharif and Rabi).",
+        "bn": "৪০ শতকের কম চাষযোগ্য জমির জন্য বছরে ₹৪,০০০ এবং ৪০ শতক বা তার বেশি জমির জন্য বছরে ₹৬,০০০ (খরিফ ও রবি দুই কিস্তিতে)।"
+      },
+      "conditions": [
+        {
+          "en": "Farming family must hold cultivable land in West Bengal and must NOT be receiving Central PM-KISAN benefits.",
+          "bn": "কৃষক পরিবারের পশ্চিমবঙ্গে চাষযোগ্য জমি থাকতে হবে এবং কেন্দ্রীয় PM-KISAN সহায়তা প্রাপক হওয়া চলবে না।"
+        },
+        {
+          "en": "Landholding threshold (below 40 decimals vs. 40 decimals or more) requires official RoR/Khatian land-record verification.",
+          "bn": "জমির পরিমাণ (৪০ শতকের কম বা ৪০ শতক ও ততোধিক) সরকারি পর্চা/খতিয়ান নথির মাধ্যমে যাচাই সাপেক্ষ।"
+        }
+      ],
+      "manualReviewRequired": true
+    },
+    {
+      "id": "component_2_pm_kisan_topup",
+      "title": {
+        "en": "Component 2: State Top-Up (Existing PM-KISAN Beneficiaries)",
+        "bn": "অংশ ২: রাজ্য টপ-আপ সহায়তা (বিদ্যমান PM-KISAN সুবিধাভোগী)"
+      },
+      "benefit": {
+        "en": "₹3,000 per year state top-up (disbursed in 3 instalments of ₹1,000 each), separate from Component 1.",
+        "bn": "বছরে ₹৩,০০০ রাজ্য টপ-আপ (প্রতি কিস্তি ₹১,০০০ করে ৩ কিস্তিতে), যা অংশ ১ থেকে সম্পূর্ণ পৃথক।"
+      },
+      "conditions": [
+        {
+          "en": "Must be an active, verified PM-KISAN beneficiary in West Bengal. Component 1 and Component 2 cannot be combined.",
+          "bn": "পশ্চিমবঙ্গের সক্রিয় ও যাচাইকৃত PM-KISAN সুবিধাভোগী হতে হবে। অংশ ১ ও অংশ ২ একসাথে প্রযোজ্য নয়।"
+        }
+      ],
+      "manualReviewRequired": true
+    }
+  ],
+  "eligibilityNotes": [
+    {
+      "en": "Eligibility is evaluated at the farming family level and depends on official land records and PM-KISAN status.",
+      "bn": "যোগ্যতা কৃষক পরিবার-স্তরে বিবেচিত হয় এবং সরকারি জমির রেকর্ড ও PM-KISAN অবস্থার ওপর নির্ভরশীল।"
+    },
+    {
+      "en": "Do not assume all farmers qualify; tenant, sharecropper (Bargadar), or joint-khatian cases require manual block-level verification.",
+      "bn": "সকল কৃষক স্বয়ংক্রিয়ভাবে যোগ্য নন; ভাগচাষি (বর্গাদার), পাট্টা বা যৌথ খতিয়ানের ক্ষেত্রে ব্লক-স্তরে ম্যানুয়াল যাচাই প্রয়োজন।"
+    }
+  ],
+  "documentRequirements": [
+    {
+      "en": "Cultivable land record (RoR / Khatian / Partha / Patta / Barga documentation as applicable — official verification required)",
+      "bn": "চাষযোগ্য জমির নথি (প্রযোজ্য ক্ষেত্রে পর্চা / খতিয়ান / পাট্টা / বর্গা নথি — সরকারি যাচাই বাধ্যতামূলক)"
+    },
+    {
+      "en": "Identity proof & West Bengal residence proof (Aadhaar / Voter ID for official verification)",
+      "bn": "পরিচয়পত্র ও পশ্চিমবঙ্গের বসবাসের প্রমাণপত্র (সরকারি যাচাইয়ের জন্য আধার / ভোটার কার্ড)"
+    },
+    {
+      "en": "Active bank account details (Aadhaar-seeded for DBT) and PM-KISAN beneficiary ID (for Component 2)",
+      "bn": "সক্রিয় ব্যাংক অ্যাকাউন্টের তথ্য (ডিবিটি-র জন্য আধার-সংযুক্ত) এবং PM-KISAN সুবিধাভোগী আইডি (অংশ ২-এর জন্য)"
+    }
+  ],
+  "applicationProcedure": [
+    {
+      "en": "Verify which component applies (Component 1 land-based vs. Component 2 PM-KISAN top-up) at the local Agriculture Office or authorized camp.",
+      "bn": "স্থানীয় কৃষি দপ্তর বা অনুমোদিত শিবিরে কোন অংশ প্রযোজ্য (অংশ ১ জমি-ভিত্তিক বা অংশ ২ PM-KISAN টপ-আপ) তা যাচাই করুন।"
+    },
+    {
+      "en": "Submit official land-record and bank details through the Government of West Bengal Agriculture Department portal/authorized channel.",
+      "bn": "পশ্চিমবঙ্গ সরকারের কৃষি দপ্তরের পোর্টাল বা অনুমোদিত কেন্দ্রের মাধ্যমে সরকারি জমির রেকর্ড ও ব্যাংকের তথ্য জমা দিন।"
+    }
+  ],
+  "uncertainOrManualReview": [
+    {
+      "en": "Exact block-level verification rules for Bargadar/Patta/joint-holding families require confirmation from the Agriculture Department.",
+      "bn": "বর্গাদার/পাট্টা/যৌথ খতিয়ানভুক্ত পরিবারের জন্য ব্লক-স্তরের সুনির্দিষ্ট যাচাই নিয়মাবলি কৃষি দপ্তরের অনুমোদন সাপেক্ষ।"
+    }
+  ]
+}

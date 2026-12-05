@@ -1,0 +1,553 @@
+{
+  "schemeId": "annapurna-yojana",
+  "version": "1.0.0",
+  "assessmentMode": "rule_based",
+  "verificationStatus": "rule_based_preliminary",
+  "effectiveDate": "2026-06-01",
+  "notificationDate": "2026-05-19",
+  "notificationRef": "2411-WCD/O/AB-4/2026",
+  "verifiedOn": "2026-12-05",
+  "name": {
+    "en": "Annapurna Yojana",
+    "bn": "অন্নপূর্ণা যোজনা"
+  },
+  "category": {
+    "en": "Women's Social & Financial Security",
+    "bn": "নারী সামাজিক ও আর্থিক সুরক্ষা"
+  },
+  "beneficiaryCategory": {
+    "en": "Eligible permanent women residents of West Bengal (aged 25–60)",
+    "bn": "পশ্চিমবঙ্গের যোগ্য স্থায়ী মহিলা বাসিন্দা (বয়স ২৫–৬০ বছর)"
+  },
+  "statusLabel": {
+    "en": "Preliminary Assessment Active",
+    "bn": "প্রাথমিক যোগ্যতা যাচাই সক্রিয়"
+  },
+  "department": {
+    "en": "Department of Women and Child Development and Social Welfare, Government of West Bengal",
+    "bn": "নারী ও শিশু উন্নয়ন এবং সমাজকল্যাণ দপ্তর, পশ্চিমবঙ্গ সরকার"
+  },
+  "benefitSummary": {
+    "en": "₹3,000 per month transferred via Direct Benefit Transfer (DBT) to an Aadhaar-seeded bank account.",
+    "bn": "আধার-সংযুক্ত ব্যাংক অ্যাকাউন্টে ডাইরেক্ট বেনিফিট ট্রান্সফার (DBT)-এর মাধ্যমে মাসে ₹৩,০০০ টাকা সহায়তা।"
+  },
+  "sources": {
+    "infoUrl": "https://wb.gov.in/government-schemes-details-annaapurna-yojana.aspx",
+    "portalUrl": "https://socialregistry.wb.gov.in/",
+    "notes": {
+      "en": "Standard operational age criterion is 25–60 years; some transitional drafts referenced 21–60. Existing Lakshmir Bhandar beneficiaries and household income checks require official portal verification.",
+      "bn": "প্রচলিত কার্যকরী বয়সসীমা ২৫–৬০ বছর; কিছু প্রাথমিক খসড়ায় ২১–৬০ বছর উল্লেখ ছিল। পূর্ববর্তী লক্ষ্মীর ভাণ্ডার সুবিধাভোগী বা পারিবারিক আয়ের তথ্য সরকারি পোর্টালে যাচাই সাপেক্ষ।"
+    }
+  },
+  "requiredDocuments": [
+    {
+      "id": "aadhaar",
+      "required": true,
+      "supportsOcr": true,
+      "extractsName": true,
+      "label": {
+        "en": "Aadhaar Card (for official portal verification and DBT linking)",
+        "bn": "আধার কার্ড (সরকারি পোর্টালে যাচাই ও ডিবিটি সংযোগের জন্য)"
+      }
+    },
+    {
+      "id": "epic",
+      "required": true,
+      "supportsOcr": true,
+      "extractsName": true,
+      "label": {
+        "en": "Voter ID Card (EPIC) / Proof of West Bengal residence",
+        "bn": "ভোটার কার্ড (EPIC) / পশ্চিমবঙ্গের স্থায়ী বসবাসের প্রমাণপত্র"
+      }
+    },
+    {
+      "id": "bank_passbook",
+      "required": true,
+      "supportsOcr": true,
+      "extractsName": true,
+      "label": {
+        "en": "Active savings bank passbook (Aadhaar-seeded for DBT)",
+        "bn": "সক্রিয় সঞ্চয়ী ব্যাংক পাসবই (ডিবিটি-র জন্য আধার-সংযুক্ত)"
+      }
+    },
+    {
+      "id": "mobile_photo",
+      "required": true,
+      "supportsOcr": false,
+      "extractsName": false,
+      "label": {
+        "en": "Active mobile number and passport-size photograph",
+        "bn": "সক্রিয় মোবাইল নম্বর ও পাসপোর্ট মাপের ছবি"
+      }
+    }
+  ],
+  "draftFields": [
+    {
+      "id": "applicant_name",
+      "sourceType": "document_name",
+      "editable": true,
+      "required": true,
+      "label": {
+        "en": "Applicant Name (from reviewed document)",
+        "bn": "আবেদনকারীর নাম (পর্যালোচিত নথি অনুযায়ী)"
+      }
+    },
+    {
+      "id": "applicant_age",
+      "sourceType": "answer",
+      "sourceKey": "applicant_age",
+      "editable": false,
+      "required": true,
+      "label": {
+        "en": "Age (Completed Years)",
+        "bn": "বয়স (পূর্ণ বছর)"
+      }
+    },
+    {
+      "id": "residency_wb",
+      "sourceType": "answer",
+      "sourceKey": "residency_wb",
+      "editable": false,
+      "required": true,
+      "label": {
+        "en": "Permanent Resident of West Bengal",
+        "bn": "পশ্চিমবঙ্গের স্থায়ী বাসিন্দা"
+      }
+    },
+    {
+      "id": "district_block_gp",
+      "sourceType": "manual",
+      "editable": true,
+      "required": true,
+      "label": {
+        "en": "District / Block / Gram Panchayat or Ward",
+        "bn": "জেলা / ব্লক / গ্রাম পঞ্চায়েত বা ওয়ার্ড"
+      }
+    },
+    {
+      "id": "govt_employment_or_pension",
+      "sourceType": "answer",
+      "sourceKey": "govt_employment_or_pension",
+      "editable": false,
+      "required": true,
+      "label": {
+        "en": "Permanent Govt. Employment / Pension Status",
+        "bn": "স্থায়ী সরকারি চাকরি বা পেনশন অবস্থা"
+      }
+    },
+    {
+      "id": "income_tax_payer",
+      "sourceType": "answer",
+      "sourceKey": "income_tax_payer",
+      "editable": false,
+      "required": true,
+      "label": {
+        "en": "Income-Tax Payer Status",
+        "bn": "আয়করদাতা অবস্থা"
+      }
+    },
+    {
+      "id": "dbt_bank_readiness",
+      "sourceType": "answer",
+      "sourceKey": "dbt_bank_readiness",
+      "editable": false,
+      "required": true,
+      "label": {
+        "en": "DBT-Ready Savings Bank Account",
+        "bn": "ডিবিটি-প্রস্তুত সঞ্চয়ী ব্যাংক অ্যাকাউন্ট"
+      }
+    },
+    {
+      "id": "operator_notes",
+      "sourceType": "manual",
+      "editable": true,
+      "required": false,
+      "label": {
+        "en": "Operator Preparation Notes",
+        "bn": "অপারেটরের প্রস্তুতিমূলক নোট"
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "residency_wb",
+      "order": 1,
+      "type": "enum_equals",
+      "required": true,
+      "label": {
+        "en": "Permanent Resident of West Bengal",
+        "bn": "পশ্চিমবঙ্গের স্থায়ী বাসিন্দা"
+      },
+      "question": {
+        "en": "Is the applicant a permanent resident of West Bengal?",
+        "bn": "আবেদনকারী কি পশ্চিমবঙ্গের স্থায়ী বাসিন্দা?"
+      },
+      "helpText": {
+        "en": "Official guidelines require the applicant to be a permanent resident of West Bengal.",
+        "bn": "সরকারি নির্দেশিকা অনুযায়ী আবেদনকারীকে পশ্চিমবঙ্গের স্থায়ী বাসিন্দা হতে হবে।"
+      },
+      "options": [
+        { "value": "yes", "label": { "en": "Yes", "bn": "হ্যাঁ" } },
+        { "value": "no", "label": { "en": "No", "bn": "না" } },
+        { "value": "unsure", "label": { "en": "Unsure / Needs proof check", "bn": "নিশ্চিত নয় / প্রমাণপত্র যাচাই প্রয়োজন" } }
+      ],
+      "rule": {
+        "expected": "yes",
+        "manualReviewValues": ["unsure"]
+      },
+      "reasonCodes": {
+        "pass": "WB_RESIDENT_CONFIRMED",
+        "fail": "NON_WB_RESIDENT",
+        "missing": "RESIDENCY_MISSING",
+        "invalid": "RESIDENCY_INVALID",
+        "manual_review": "RESIDENCY_NEEDS_REVIEW"
+      },
+      "explanations": {
+        "pass": {
+          "en": "Applicant confirmed permanent residency in West Bengal.",
+          "bn": "আবেদনকারী পশ্চিমবঙ্গের স্থায়ী বাসিন্দা হিসেবে নিশ্চিত করেছেন।"
+        },
+        "fail": {
+          "en": "Annapurna Yojana requires the applicant to be a permanent resident of West Bengal.",
+          "bn": "অন্নপূর্ণা যোজনার জন্য আবেদনকারীকে অবশ্যই পশ্চিমবঙ্গের স্থায়ী বাসিন্দা হতে হবে।"
+        },
+        "missing": {
+          "en": "Residency information was not provided.",
+          "bn": "বসবাসের তথ্য প্রদান করা হয়নি।"
+        },
+        "invalid": {
+          "en": "The residency selection is invalid.",
+          "bn": "বসবাসের প্রদত্ত উত্তরটি সঠিক নয়।"
+        },
+        "manual_review": {
+          "en": "Permanent residency in West Bengal could not be confirmed and requires document review.",
+          "bn": "পশ্চিমবঙ্গের স্থায়ী বসবাসের তথ্য নিশ্চিত করা যায়নি; নথিপত্র যাচাই প্রয়োজন।"
+        }
+      },
+      "source": {
+        "label": {
+          "en": "Govt. of West Bengal — Annapurna Yojana Guidelines",
+          "bn": "পশ্চিমবঙ্গ সরকার — অন্নপূর্ণা যোজনা নির্দেশিকা"
+        },
+        "url": "https://wb.gov.in/government-schemes-details-annaapurna-yojana.aspx",
+        "ref": "Notification No. 2411-WCD/O/AB-4/2026"
+      }
+    },
+    {
+      "id": "applicant_gender",
+      "order": 2,
+      "type": "enum_equals",
+      "required": true,
+      "label": {
+        "en": "Woman Applicant",
+        "bn": "মহিলা আবেদনকারী"
+      },
+      "question": {
+        "en": "Is the applicant a woman?",
+        "bn": "আবেদনকারী কি একজন মহিলা?"
+      },
+      "helpText": {
+        "en": "Annapurna Yojana is a women-focused social assistance scheme.",
+        "bn": "অন্নপূর্ণা যোজনা শুধুমাত্র মহিলাদের জন্য সামাজিক সহায়তা প্রকল্প।"
+      },
+      "options": [
+        { "value": "female", "label": { "en": "Yes (Woman)", "bn": "হ্যাঁ (মহিলা)" } },
+        { "value": "other", "label": { "en": "No", "bn": "না" } }
+      ],
+      "rule": {
+        "expected": "female",
+        "manualReviewValues": []
+      },
+      "reasonCodes": {
+        "pass": "FEMALE_APPLICANT_CONFIRMED",
+        "fail": "GENDER_CRITERIA_NOT_MET",
+        "missing": "GENDER_MISSING",
+        "invalid": "GENDER_INVALID",
+        "manual_review": "GENDER_NEEDS_REVIEW"
+      },
+      "explanations": {
+        "pass": {
+          "en": "Applicant meets the woman-applicant criterion.",
+          "bn": "আবেদনকারী মহিলা আবেদনকারীর শর্ত পূরণ করেছেন।"
+        },
+        "fail": {
+          "en": "Under official guidelines, Annapurna Yojana assistance is designated for women applicants.",
+          "bn": "সরকারি নির্দেশিকা অনুযায়ী অন্নপূর্ণা যোজনা শুধুমাত্র মহিলা আবেদনকারীদের জন্য নির্ধারিত।"
+        },
+        "missing": {
+          "en": "Applicant gender criterion was not answered.",
+          "bn": "আবেদনকারীর লিঙ্গ সংক্রান্ত তথ্য দেওয়া হয়নি।"
+        },
+        "invalid": {
+          "en": "The selected option is invalid.",
+          "bn": "নির্বাচিত উত্তরটি সঠিক নয়।"
+        },
+        "manual_review": {
+          "en": "Requires manual verification.",
+          "bn": "ম্যানুয়াল যাচাই প্রয়োজন।"
+        }
+      },
+      "source": {
+        "label": {
+          "en": "Govt. of West Bengal — Annapurna Yojana Guidelines",
+          "bn": "পশ্চিমবঙ্গ সরকার — অন্নপূর্ণা যোজনা নির্দেশিকা"
+        },
+        "url": "https://wb.gov.in/government-schemes-details-annaapurna-yojana.aspx",
+        "ref": "WCD & SW Dept., Govt. of WB"
+      }
+    },
+    {
+      "id": "applicant_age",
+      "order": 3,
+      "type": "number_range",
+      "required": true,
+      "label": {
+        "en": "Age (25 to 60 Years)",
+        "bn": "বয়স (২৫ থেকে ৬০ বছর)"
+      },
+      "question": {
+        "en": "What is the applicant's completed age in years?",
+        "bn": "আবেদনকারীর বর্তমান পূর্ণ বয়স (বছরে) কত?"
+      },
+      "helpText": {
+        "en": "Standard operational age bracket is 25 to 60 years at the time of application.",
+        "bn": "আবেদনের সময় প্রচলিত কার্যকরী বয়সসীমা ২৫ থেকে ৬০ বছরের মধ্যে হতে হবে।"
+      },
+      "rule": {
+        "min": 25,
+        "max": 60,
+        "validMin": 0,
+        "validMax": 120
+      },
+      "reasonCodes": {
+        "pass": "AGE_IN_RANGE",
+        "fail": "AGE_OUT_OF_RANGE",
+        "missing": "AGE_MISSING",
+        "invalid": "AGE_INVALID",
+        "manual_review": "AGE_NEEDS_REVIEW"
+      },
+      "explanations": {
+        "pass": {
+          "en": "Applicant's age is within the 25–60 years requirement.",
+          "bn": "আবেদনকারীর বয়স ২৫–৬০ বছরের নির্ধারিত সীমার মধ্যে রয়েছে।"
+        },
+        "fail": {
+          "en": "Applicant's age is outside the standard 25–60 years age bracket for Annapurna Yojana.",
+          "bn": "আবেদনকারীর বয়স অন্নপূর্ণা যোজনার নির্ধারিত ২৫–৬০ বছরের সীমার বাইরে।"
+        },
+        "missing": {
+          "en": "Applicant's age was not entered.",
+          "bn": "আবেদনকারীর বয়স উল্লেখ করা হয়নি।"
+        },
+        "invalid": {
+          "en": "Please enter a valid whole number for age between 0 and 120.",
+          "bn": "দয়া করে ০ থেকে ১২০-এর মধ্যে একটি সঠিক পূর্ণসংখ্যা বয়স লিখুন।"
+        },
+        "manual_review": {
+          "en": "Age requires document verification.",
+          "bn": "বয়স প্রমাণের নথি যাচাই প্রয়োজন।"
+        }
+      },
+      "source": {
+        "label": {
+          "en": "Govt. of West Bengal — Annapurna Yojana Guidelines",
+          "bn": "পশ্চিমবঙ্গ সরকার — অন্নপূর্ণা যোজনা নির্দেশিকা"
+        },
+        "url": "https://wb.gov.in/government-schemes-details-annaapurna-yojana.aspx",
+        "ref": "Standard bracket: 25–60 years"
+      }
+    },
+    {
+      "id": "govt_employment_or_pension",
+      "order": 4,
+      "type": "enum_equals",
+      "required": true,
+      "label": {
+        "en": "No Permanent Govt. Employment or Pension",
+        "bn": "স্থায়ী সরকারি চাকরি বা পেনশন না থাকা"
+      },
+      "question": {
+        "en": "Is the applicant in permanent government employment or receiving a regular government salary/pension (including statutory/local bodies or govt-aided institutions)?",
+        "bn": "আবেদনকারী কি স্থায়ী সরকারি চাকরিতে নিযুক্ত অথবা নিয়মিত সরকারি বেতন/পেনশন (পঞ্চায়েত, পুরসভা বা সরকার-পোষিত প্রতিষ্ঠান সহ) পান?"
+      },
+      "helpText": {
+        "en": "Permanent government employees and regular government pensioners are excluded under scheme rules.",
+        "bn": "স্থায়ী সরকারি কর্মচারী ও নিয়মিত সরকারি পেনশনভোগীরা এই প্রকল্পের আওতাভুক্ত নন।"
+      },
+      "options": [
+        { "value": "no", "label": { "en": "No", "bn": "না" } },
+        { "value": "yes", "label": { "en": "Yes", "bn": "হ্যাঁ" } },
+        { "value": "unsure", "label": { "en": "Unsure / Needs verification", "bn": "নিশ্চিত নয় / যাচাই প্রয়োজন" } }
+      ],
+      "rule": {
+        "expected": "no",
+        "manualReviewValues": ["unsure"]
+      },
+      "reasonCodes": {
+        "pass": "NO_GOVT_EMPLOYMENT_OR_PENSION",
+        "fail": "RESTRICTED_GOVT_EMPLOYMENT_OR_PENSION",
+        "missing": "EMPLOYMENT_STATUS_MISSING",
+        "invalid": "EMPLOYMENT_STATUS_INVALID",
+        "manual_review": "EMPLOYMENT_STATUS_NEEDS_REVIEW"
+      },
+      "explanations": {
+        "pass": {
+          "en": "Applicant confirmed they do not receive permanent government salary or pension.",
+          "bn": "আবেদনকারী নিশ্চিত করেছেন যে তিনি স্থায়ী সরকারি বেতন বা পেনশন পান না।"
+        },
+        "fail": {
+          "en": "Persons in permanent government employment or receiving a regular government salary/pension are not eligible.",
+          "bn": "স্থায়ী সরকারি চাকরি বা নিয়মিত সরকারি বেতন/পেনশন প্রাপকরা এই প্রকল্পে যোগ্য নন।"
+        },
+        "missing": {
+          "en": "Government employment or pension status was not provided.",
+          "bn": "সরকারি চাকরি বা পেনশন সংক্রান্ত তথ্য দেওয়া হয়নি।"
+        },
+        "invalid": {
+          "en": "The employment/pension selection is invalid.",
+          "bn": "চাকরি বা পেনশন সংক্রান্ত প্রদত্ত উত্তরটি সঠিক নয়।"
+        },
+        "manual_review": {
+          "en": "Employment or pension status is uncertain and requires manual verification.",
+          "bn": "সরকারি চাকরি বা পেনশনের অবস্থা নিশ্চিত নয়; ম্যানুয়াল যাচাই প্রয়োজন।"
+        }
+      },
+      "source": {
+        "label": {
+          "en": "Govt. of West Bengal — Exclusion Criteria",
+          "bn": "পশ্চিমবঙ্গ সরকার — বর্জনীয় শর্তাবলী"
+        },
+        "url": "https://wb.gov.in/government-schemes-details-annaapurna-yojana.aspx",
+        "ref": "WCD & SW Dept. Exclusion Clause"
+      }
+    },
+    {
+      "id": "income_tax_payer",
+      "order": 5,
+      "type": "enum_equals",
+      "required": true,
+      "label": {
+        "en": "Non Income-Tax Payer",
+        "bn": "আয়করদাতা না হওয়া"
+      },
+      "question": {
+        "en": "Is the applicant an income-tax payer?",
+        "bn": "আবেদনকারী কি একজন আয়করদাতা (Income-Tax Payer)?"
+      },
+      "helpText": {
+        "en": "Income-tax payers are excluded from receiving Annapurna Yojana assistance.",
+        "bn": "আয়করদাতারা অন্নপূর্ণা যোজনার আর্থিক সহায়তার জন্য যোগ্য নন।"
+      },
+      "options": [
+        { "value": "no", "label": { "en": "No", "bn": "না" } },
+        { "value": "yes", "label": { "en": "Yes", "bn": "হ্যাঁ" } },
+        { "value": "unsure", "label": { "en": "Unsure / Needs verification", "bn": "নিশ্চিত নয় / যাচাই প্রয়োজন" } }
+      ],
+      "rule": {
+        "expected": "no",
+        "manualReviewValues": ["unsure"]
+      },
+      "reasonCodes": {
+        "pass": "NON_TAX_PAYER_CONFIRMED",
+        "fail": "INCOME_TAX_PAYER_EXCLUDED",
+        "missing": "TAX_STATUS_MISSING",
+        "invalid": "TAX_STATUS_INVALID",
+        "manual_review": "TAX_STATUS_NEEDS_REVIEW"
+      },
+      "explanations": {
+        "pass": {
+          "en": "Applicant confirmed they are not an income-tax payer.",
+          "bn": "আবেদনকারী নিশ্চিত করেছেন যে তিনি আয়করদাতা নন।"
+        },
+        "fail": {
+          "en": "Income-tax payers are disqualified under Annapurna Yojana guidelines.",
+          "bn": "অন্নপূর্ণা যোজনার নির্দেশিকা অনুযায়ী আয়করদাতারা এই প্রকল্পে অযোগ্য।"
+        },
+        "missing": {
+          "en": "Income-tax status was not provided.",
+          "bn": "আয়কর সংক্রান্ত তথ্য দেওয়া হয়নি।"
+        },
+        "invalid": {
+          "en": "The income-tax selection is invalid.",
+          "bn": "আয়কর সংক্রান্ত প্রদত্ত উত্তরটি সঠিক নয়।"
+        },
+        "manual_review": {
+          "en": "Income-tax status could not be confirmed and requires manual review.",
+          "bn": "আয়কর সংক্রান্ত তথ্য নিশ্চিত করা যায়নি; ম্যানুয়াল যাচাই প্রয়োজন।"
+        }
+      },
+      "source": {
+        "label": {
+          "en": "Govt. of West Bengal — Exclusion Criteria",
+          "bn": "পশ্চিমবঙ্গ সরকার — বর্জনীয় শর্তাবলী"
+        },
+        "url": "https://wb.gov.in/government-schemes-details-annaapurna-yojana.aspx",
+        "ref": "WCD & SW Dept. Exclusion Clause"
+      }
+    },
+    {
+      "id": "dbt_bank_readiness",
+      "order": 6,
+      "type": "manual_review_check",
+      "required": true,
+      "label": {
+        "en": "DBT Bank Readiness & Portal Verification",
+        "bn": "ডিবিটি ব্যাংক প্রস্তুতি ও পোর্টাল যাচাই"
+      },
+      "question": {
+        "en": "Does the applicant have an active savings bank account ready for Direct Benefit Transfer (DBT)? (Do not enter any Aadhaar or account number.)",
+        "bn": "আবেদনকারীর কি ডাইরেক্ট বেনিফিট ট্রান্সফার (DBT)-এর জন্য সক্রিয় সঞ্চয়ী ব্যাংক অ্যাকাউন্ট প্রস্তুত আছে? (কোনো আধার বা অ্যাকাউন্ট নম্বর দেবেন না।)"
+      },
+      "helpText": {
+        "en": "Benefits are disbursed via DBT. Official portal checks also verify Aadhaar-seeding and any prior Lakshmir Bhandar migration.",
+        "bn": "সহায়তার টাকা ডিবিটি-র মাধ্যমে পাঠানো হয়। সরকারি পোর্টালে আধার-সংযোগ ও পূর্ববর্তী লক্ষ্মীর ভাণ্ডার তথ্য যাচাই করা হয়।"
+      },
+      "options": [
+        { "value": "yes", "label": { "en": "Yes, active DBT-ready account", "bn": "হ্যাঁ, সক্রিয় ডিবিটি-প্রস্তুত অ্যাকাউন্ট আছে" } },
+        { "value": "no", "label": { "en": "No, needs bank/DBT setup", "bn": "না, ব্যাংক/ডিবিটি প্রস্তুতি প্রয়োজন" } },
+        { "value": "unsure", "label": { "en": "Unsure / Needs bank check", "bn": "নিশ্চিত নয় / ব্যাংক যাচাই প্রয়োজন" } }
+      ],
+      "rule": {
+        "passValues": ["yes"],
+        "manualReviewValues": ["no", "unsure"]
+      },
+      "reasonCodes": {
+        "pass": "DBT_BANK_READY",
+        "fail": "DBT_BANK_NOT_READY",
+        "missing": "DBT_STATUS_MISSING",
+        "invalid": "DBT_STATUS_INVALID",
+        "manual_review": "DBT_OR_PORTAL_REVIEW_REQUIRED"
+      },
+      "explanations": {
+        "pass": {
+          "en": "Applicant reported an active DBT-ready savings account. Final Aadhaar-seeding and portal status must still be verified on the official portal.",
+          "bn": "আবেদনকারী সক্রিয় ডিবিটি-প্রস্তুত অ্যাকাউন্ট থাকার কথা জানিয়েছেন। চূড়ান্ত আধার-সংযোগ সরকারি পোর্টালে যাচাই সাপেক্ষ।"
+        },
+        "fail": {
+          "en": "DBT-ready bank account is required for disbursement.",
+          "bn": "সহায়তা পাওয়ার জন্য ডিবিটি-প্রস্তুত ব্যাংক অ্যাকাউন্ট প্রয়োজন।"
+        },
+        "missing": {
+          "en": "DBT bank readiness was not answered.",
+          "bn": "ডিবিটি ব্যাংক প্রস্তুতির উত্তর দেওয়া হয়নি।"
+        },
+        "invalid": {
+          "en": "The selected option is invalid.",
+          "bn": "নির্বাচিত উত্তরটি সঠিক নয়।"
+        },
+        "manual_review": {
+          "en": "DBT bank seeding or prior Lakshmir Bhandar migration status requires manual verification at the bank or on socialregistry.wb.gov.in.",
+          "bn": "ডিবিটি ব্যাংক সংযোগ বা পূর্ববর্তী লক্ষ্মীর ভাণ্ডার তথ্য ব্যাংক বা socialregistry.wb.gov.in পোর্টালে যাচাই করা প্রয়োজন।"
+        }
+      },
+      "source": {
+        "label": {
+          "en": "West Bengal Social Registry Portal",
+          "bn": "পশ্চিমবঙ্গ সোশ্যাল রেজিস্ট্রি পোর্টাল"
+        },
+        "url": "https://socialregistry.wb.gov.in/",
+        "ref": "DBT & Portal Verification"
+      }
+    }
+  ]
+}

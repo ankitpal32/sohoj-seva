@@ -1,0 +1,124 @@
+{
+  "schemeId": "bharosha",
+  "version": "1.0.0",
+  "assessmentMode": "info_only_manual_review",
+  "verificationStatus": "scheduled_effective_2027_manual_review",
+  "effectiveDate": "2027-01-01",
+  "notificationDate": "2026-11-25",
+  "notificationRef": "1277/DYS/1S-03/2026 (Kolkata Gazette, Extraordinary)",
+  "verifiedOn": "2026-12-05",
+  "name": {
+    "en": "Bharosha Scheme (BHARSHA)",
+    "bn": "ভরসা প্রকল্প (BHARSHA)"
+  },
+  "category": {
+    "en": "Youth & Employment Assistance",
+    "bn": "যুব ও কর্মসংস্থান সহায়তা"
+  },
+  "department": {
+    "en": "Department of Youth Services & Sports, Government of West Bengal",
+    "bn": "যুব কল্যাণ ও ক্রীড়া দপ্তর, পশ্চিমবঙ্গ সরকার"
+  },
+  "beneficiaryCategory": {
+    "en": "Eligible educated unemployed youth in West Bengal (aged 21–45 as of 1 January 2027)",
+    "bn": "পশ্চিমবঙ্গের যোগ্য শিক্ষিত বেকার যুবক-যুবতী (১ জানুয়ারি ২০২৭ অনুযায়ী বয়স ২১–৪৫ বছর)"
+  },
+  "statusLabel": {
+    "en": "Scheduled Effective 1 January 2027 (Manual Review Only)",
+    "bn": "কার্যকর হবে ১ জানুয়ারি ২০২৭ (শুধুমাত্র তথ্য ও ম্যানুয়াল যাচাই)"
+  },
+  "benefitSummary": {
+    "en": "₹1,500/month (non-graduate / undergraduate Madhyamik+) or ₹2,000/month (graduate & Govt. ITI certificate holders) for up to 5 years via DBT.",
+    "bn": "নন-গ্র্যাজুয়েট / মাধ্যমিক উত্তীর্ণ: মাসে ₹১,৫০০ এবং স্নাতক ও সরকারি ITI উত্তীর্ণ: মাসে ₹২,০০০ (সর্বোচ্চ ৫ বছর পর্যন্ত ডিবিটি-র মাধ্যমে)।"
+  },
+  "description": {
+    "en": "Financial assistance scheme for eligible educated unemployed youth in West Bengal, scheduled to take effect on 1 January 2027. Distinct from the earlier Banglar Yuba Sathi scheme.",
+    "bn": "পশ্চিমবঙ্গের যোগ্য শিক্ষিত বেকার যুবক-যুবতীদের জন্য আর্থিক সহায়তা প্রকল্প, যা ১ জানুয়ারি ২০২৭ থেকে কার্যকর হওয়ার কথা। এটি পূর্ববর্তী বাংলার যুব সাথী প্রকল্প থেকে সম্পূর্ণ পৃথক।"
+  },
+  "sources": {
+    "infoUrl": "https://bharsha.wb.gov.in",
+    "portalUrl": "https://bharsha.wb.gov.in",
+    "notes": {
+      "en": "Notified via Kolkata Gazette (Extraordinary) on 25 Nov 2026 (No. 1277/DYS/1S-03/2026), effective 1 Jan 2027. Do not confuse with Banglar Yuba Sathi (21–40 / ₹1,500). Applications are not assumed open until officially announced.",
+      "bn": "২৫ নভেম্বর ২০২৬-এর কলকাতা গেজেট বিজ্ঞপ্তি (নং 1277/DYS/1S-03/2026) অনুযায়ী ১ জানুয়ারি ২০২৭ থেকে কার্যকর। পূর্ববর্তী বাংলার যুব সাথী (২১–৪০ বছর / ₹১,৫০০) প্রকল্পের সাথে গুলিয়ে ফেলবেন না। সরকারি ঘোষণা ছাড়া আবেদন চালু ধরে নেওয়া যাবে না।"
+    }
+  },
+  "components": [
+    {
+      "id": "tier_non_graduate",
+      "title": {
+        "en": "Tier 1: Non-Graduate / Undergraduate (Madhyamik or Equivalent Passed)",
+        "bn": "স্তর ১: নন-গ্র্যাজুয়েট / আন্ডারগ্র্যাজুয়েট (মাধ্যমিক বা সমতুল্য উত্তীর্ণ)"
+      },
+      "benefit": {
+        "en": "₹1,500 per month via DBT (up to 5 years subject to continuous eligibility).",
+        "bn": "প্রতি মাসে ₹১,৫০০ ডিবিটি-র মাধ্যমে (শর্তসাপেক্ষে সর্বোচ্চ ৫ বছর)।"
+      },
+      "conditions": [
+        {
+          "en": "Aged 21–45 years as of 1 January 2027 and passed Madhyamik (Class 10) or equivalent.",
+          "bn": "১ জানুয়ারি ২০২৭ অনুযায়ী বয়স ২১–৪৫ বছরের মধ্যে এবং মাধ্যমিক বা সমতুল্য পরীক্ষায় উত্তীর্ণ।"
+        }
+      ],
+      "manualReviewRequired": true
+    },
+    {
+      "id": "tier_graduate_iti",
+      "title": {
+        "en": "Tier 2: Graduates & Government ITI Certificate Holders",
+        "bn": "স্তর ২: স্নাতক এবং সরকারি ITI বৃত্তিমূলক শংসাপত্রধারী"
+      },
+      "benefit": {
+        "en": "₹2,000 per month via DBT (up to 5 years subject to continuous eligibility).",
+        "bn": "প্রতি মাসে ₹২,০০০ ডিবিটি-র মাধ্যমে (শর্তসাপেক্ষে সর্বোচ্চ ৫ বছর)।"
+      },
+      "conditions": [
+        {
+          "en": "Aged 21–45 years as of 1 January 2027 and holding an eligible graduate degree or Government ITI vocational certificate.",
+          "bn": "১ জানুয়ারি ২০২৭ অনুযায়ী বয়স ২১–৪৫ বছরের মধ্যে এবং স্বীকৃত স্নাতক ডিগ্রি বা সরকারি ITI শংসাপত্রধারী।"
+        }
+      ],
+      "manualReviewRequired": true
+    }
+  ],
+  "eligibilityNotes": [
+    {
+      "en": "Permanent resident of West Bengal and completely unemployed (not in government, private, or self-employment).",
+      "bn": "পশ্চিমবঙ্গের স্থায়ী বাসিন্দা এবং সম্পূর্ণ বেকার হতে হবে (সরকারি, বেসরকারি বা স্বনির্ভর কর্মসংস্থানে যুক্ত নন)।"
+    },
+    {
+      "en": "Family cap: Maximum of two (2) members from the same family may avail benefits.",
+      "bn": "পারিবারিক সীমা: একই পরিবার থেকে সর্বোচ্চ দুই (২) জন সদস্য এই সুবিধা পেতে পারেন।"
+    },
+    {
+      "en": "SIR Electoral Roll condition (Manual Review): Name must appear in the final electoral roll published after Special Intensive Revision (SIR), OR case pending before SIR Appellate Tribunal, OR application under Citizenship Amendment Act (CAA) under consideration.",
+      "bn": "SIR ভোটার তালিকা শর্ত (ম্যানুয়াল যাচাই): স্পেশাল ইনটেনসিভ রিভিশন (SIR)-এর চূড়ান্ত ভোটার তালিকায় নাম থাকতে হবে, অথবা SIR আপিল ট্রাইব্যুনালে মামলা বিচারাধীন, অথবা CAA আবেদন বিবেচনাধীন থাকতে হবে।"
+    },
+    {
+      "en": "Exclusions: Beneficiaries of Annapurna Yojana or other state social security schemes are excluded (Manabik disability pension recipients are permitted).",
+      "bn": "ব্যতিক্রম ও বর্জন: অন্নপূর্ণা যোজনা বা অন্যান্য রাজ্য সামাজিক সুরক্ষা প্রকল্পের সুবিধাভোগীরা যোগ্য নন (মানবিক প্রতিবন্ধী পেনশন প্রাপকরা আবেদন করতে পারবেন)।"
+    }
+  ],
+  "documentRequirements": [
+    {
+      "en": "Official uploadable document checklist and submission deadlines are pending operational guidelines for the 1 January 2027 rollout. Expect age proof, educational/ITI certificate, WB residence, SIR electoral roll / Tribunal / CAA proof, and Aadhaar-seeded bank details subject to official portal notification.",
+      "bn": "১ জানুয়ারি ২০২৭ কার্যকর হওয়ার পূর্ববর্তী সরকারি নির্দেশিকা অনুযায়ী চূড়ান্ত নথির তালিকা ও সময়সীমা প্রকাশিত হবে। সরকারি বিজ্ঞপ্তি সাপেক্ষে বয়স, শিক্ষাগত/ITI শংসাপত্র, বসবাস, SIR ভোটার তালিকা/ট্রাইব্যুনাল/CAA প্রমাণ ও আধার-সংযুক্ত ব্যাংক তথ্য প্রয়োজন হতে পারে।"
+    }
+  ],
+  "applicationProcedure": [
+    {
+      "en": "Scheme takes effect from 1 January 2027; watch official announcements on bharsha.wb.gov.in and Apnar Sarkar Apnar Pashe channels before assuming applications are open.",
+      "bn": "প্রকল্পটি ১ জানুয়ারি ২০২৭ থেকে কার্যকর হবে; আবেদন শুরু হয়েছে কি না তা জানতে bharsha.wb.gov.in এবং 'আপনার সরকার আপনার পাশে' সরকারি ঘোষণার ওপর নজর রাখুন।"
+    }
+  ],
+  "uncertainOrManualReview": [
+    {
+      "en": "SIR electoral roll / SIR Appellate Tribunal / CAA verification requires manual review against official records.",
+      "bn": "SIR ভোটার তালিকা / SIR আপিল ট্রাইব্যুনাল / CAA সংক্রান্ত তথ্য সরকারি রেকর্ডের সাথে ম্যানুয়াল যাচাই সাপেক্ষ।"
+    },
+    {
+      "en": "Application window opening dates and final document upload specifications are not assumed open prior to official portal launch.",
+      "bn": "সরকারি পোর্টাল চালুর পূর্বে আবেদন শুরুর তারিখ বা চূড়ান্ত নথির তালিকা অনুমান করা যাবে না।"
+    }
+  ]
+}
